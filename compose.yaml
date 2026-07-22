@@ -1,0 +1,12 @@
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DATABASE: mydatabase
+    ports:
+      - "5455:5432"
+
+    volumes:
+      - ./data:/var/lib/postgresql/data

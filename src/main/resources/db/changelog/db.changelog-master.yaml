@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: db.changelog-master
+      author: devjoaopr
+
+  - include:
+      file:
+      relativeToChangelogFile: true
